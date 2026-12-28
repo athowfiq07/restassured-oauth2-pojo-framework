@@ -1,8 +1,6 @@
 package placeapi;
-
-
+import org.payload.RequestBodies;
 import io.restassured.path.json.JsonPath;
-import or.payload.RequestBodies;
 
 public class ComplexJson {
 

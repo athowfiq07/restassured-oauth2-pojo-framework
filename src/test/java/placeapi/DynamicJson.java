@@ -1,6 +1,6 @@
 package placeapi;
 
-import or.payload.RequestBodies;
+import org.payload.RequestBodies;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 import org.utils.ReusableMethods;

@@ -1,4 +1,4 @@
-package or.payload;
+package org.payload;
 
 public class RequestBodies {
 	

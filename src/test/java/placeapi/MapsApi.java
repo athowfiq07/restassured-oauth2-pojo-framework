@@ -14,7 +14,7 @@ import org.utils.ReusableMethods;
 import io.restassured.path.json.JsonPath;
 
 import io.restassured.response.Response;
-import or.payload.RequestBodies;
+import org.payload.RequestBodies;
 
 public class MapsApi {
 
